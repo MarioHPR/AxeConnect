@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+.build/
+
+# local env files
+.env
+.env.*
+
+# editor files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# package manager lockfiles
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+desktop.ini
+
+# misc
+coverage/
+.idea/
